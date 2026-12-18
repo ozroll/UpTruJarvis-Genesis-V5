@@ -1,0 +1,22 @@
+Reconciled Operations Report • as of 2026-12-17
+15 raw records; 14 cases
+Invoice-ready: 3; blocked: 8; needs review: 3
+Technically cleared total: ZAR 5575.00
+Human approval: REQUIRED. Invoices issued: 0.
+T001 | APPROVE | 1500.00 | sources R01
+T002 | APPROVE | 2200.00 | sources R02
+T003 | BLOCK | 1150.00 | sources R03 | orbit/POD_MISSING: R03.pod_status
+T004 | BLOCK | unresolved | sources R04, R05 | ledger/DUPLICATE_TRIP_ID: R04.trip_id, R05.trip_id
+T005 | BLOCK | 1800.00 | sources R06 | orbit/SERVICE_KM_DUE: R06.odometer_km, R06.service_due_km
+T006 | BLOCK | 2100.00 | sources R07 | ledger/BILLED_AMOUNT_MISMATCH: R07.quantity, R07.unit_rate, R07.manifest_amount, R07.billed_amount
+T007 | NEEDS_REVIEW | unresolved | sources R08 | nova/MISSING_REQUIRED_FIELD: R08.driver
+T008 | NEEDS_REVIEW | unresolved | sources R09 | nova/INVALID_DATE: R09.delivery_date
+T009 | BLOCK | 2000.00 | sources R10 | ledger/DUPLICATE_SIGNATURE: R10.route, R10.delivery_date, R10.manifest_amount, R11.route, R11.delivery_date, R11.manifest_amount
+T010 | BLOCK | 2000.00 | sources R11 | ledger/DUPLICATE_SIGNATURE: R10.route, R10.delivery_date, R10.manifest_amount, R11.route, R11.delivery_date, R11.manifest_amount
+T011 | BLOCK | 1300.00 | sources R12 | orbit/POD_MISSING: R12.pod_status; orbit/SERVICE_DATE_DUE: R12.service_due_date, as_of_date
+T012 | BLOCK | 600.00 | sources R13 | orbit/POD_PENDING: R13.pod_status; orbit/TRIP_LOG_INCOMPLETE: R13.trip_log
+T013 | APPROVE | 1875.00 | sources R14
+UNIDENTIFIED:R15 | NEEDS_REVIEW | unresolved | sources R15 | nova/MISSING_REQUIRED_FIELD: R15.trip_id
+Approval queue: T001, T002, T013
+Correct flagged values or provide source evidence and reconcile again before approval.
+Verified specialist replies: nova (agent1q25haxkk7ew228flg0chguendqs4mlxvhp7vted2fus7l5aehq3xs8vjcha, request 88d67608-d1d1-4d74-bc75-c4283eb651fa), orbit (agent1qd6vvft69dqfj4ywhe02yfm7xz0sk2tffuedvszgpa62rf2j9lpyv0vvspl, request 64c7b61d-5898-4a54-ab67-07253a5dc72a), ledger (agent1qv22adw5rh3guhxxhusjjf6pt60ehm7hgkc82ue5rt6dud57fwl55k5tg37, request 53625336-6ee7-4faa-99fd-1a4eb97ad2c4), sage (agent1qfxyy74twvg3vvf8v83fswlvmleu4653adm5vwes9vz6a4y57v47c63kfm7, request 55e2a896-60a9-4d16-8209-96fd9d45656a)

@@ -1,0 +1,1 @@
+DEGRADED: ledger unavailable after two attempts. No report or invoice released.

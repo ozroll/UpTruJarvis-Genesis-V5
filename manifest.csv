@@ -1,0 +1,16 @@
+source_id,trip_id,vehicle_id,driver,route,delivery_date,pod_status,trip_log,quantity,unit_rate,manifest_amount,billed_amount,odometer_km,service_due_km,service_due_date
+R01,T001,V101,Driver A,"Benoni > Germiston",2026-12-15, Received ,complete,2,750,"R 1,500.00",1500,126000,130000,2027-01-15
+R02,T002,V102,Driver B,"Pretoria > Midrand",16/12/2026,received,complete,4,550,2200,2200,95000,100000,2027-02-01
+R03,T003,V103,Driver C,"Boksburg > Alberton",2026-12-16,missing,complete,1,1150,1150,1150,71000,75000,2027-01-20
+R04,T004,V104,Driver D,"Germiston > Sandton",2026-12-15,received,complete,2,900,1800,1800,41000,45000,2027-01-30
+R05, T004 ,V104,Driver D,"Germiston > Sandton",2026-12-15,received,complete,2,900,1800,1800,41000,45000,2027-01-30
+R06,T005,V105,Driver E,"Kempton Park > Centurion",2026-12-16,received,complete,3,600,1800,1800,150050,150000,2027-01-25
+R07,T006,V106,Driver F,"Springs > Nigel",2026-12-16,received,complete,3,700,2100,2400,62000,68000,2027-01-28
+R08,T007,V107,,"Brakpan > Heidelberg",2026-12-16,received,complete,2,800,1600,1600,89000,95000,2027-01-10
+R09,T008,V108,Driver H,"Berea > Rosebank",2026-13-16,received,complete,1,950,950,950,34000,40000,2027-01-09
+R10,T009,V109,Driver I,"Midrand > Randburg",2026-12-16,received,complete,2,1000,2000,2000,53000,60000,2027-01-12
+R11,T010,V110,Driver J," midrand > randburg ",16/12/2026,received,complete,2,1000,2000,2000,55000,60000,2027-01-12
+R12,T011,V111,Driver K,"Daveyton > Isando",2026-12-17,missing,complete,1,1300,1300,1300,70000,75000,2026-12-17
+R13,T012,V112,Driver L,"Katlehong > Wadeville",2026-12-17,pending,incomplete,1,600,600,600,83000,90000,2027-01-05
+R14,T013,V113,Driver M,"Roodepoort > Johannesburg",2026-12-17,RECEIVED,complete,2.5,750,1875,1875,26000,30000,2027-03-01
+R15,,V114,Driver N,"Edenvale > Bedfordview",2026-12-17,received,complete,1,500,500,500,28000,30000,2027-02-01

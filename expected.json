@@ -1,0 +1,30 @@
+{
+  "fixture_version": "5.0-phase1",
+  "as_of_date": "2026-12-17",
+  "currency": "ZAR",
+  "raw_records": 15,
+  "case_count": 14,
+  "decisions": [
+    {"case_id":"T001","source_ids":["R01"],"decision":"APPROVE","calculated_total":"1500.00","findings":[]},
+    {"case_id":"T002","source_ids":["R02"],"decision":"APPROVE","calculated_total":"2200.00","findings":[]},
+    {"case_id":"T003","source_ids":["R03"],"decision":"BLOCK","calculated_total":"1150.00","findings":[{"agent":"orbit","code":"POD_MISSING","evidence":["R03.pod_status"]}]},
+    {"case_id":"T004","source_ids":["R04","R05"],"decision":"BLOCK","calculated_total":null,"findings":[{"agent":"ledger","code":"DUPLICATE_TRIP_ID","evidence":["R04.trip_id","R05.trip_id"]}]},
+    {"case_id":"T005","source_ids":["R06"],"decision":"BLOCK","calculated_total":"1800.00","findings":[{"agent":"orbit","code":"SERVICE_KM_DUE","evidence":["R06.odometer_km","R06.service_due_km"]}]},
+    {"case_id":"T006","source_ids":["R07"],"decision":"BLOCK","calculated_total":"2100.00","findings":[{"agent":"ledger","code":"BILLED_AMOUNT_MISMATCH","evidence":["R07.quantity","R07.unit_rate","R07.manifest_amount","R07.billed_amount"]}]},
+    {"case_id":"T007","source_ids":["R08"],"decision":"NEEDS_REVIEW","calculated_total":null,"findings":[{"agent":"nova","code":"MISSING_REQUIRED_FIELD","evidence":["R08.driver"]}]},
+    {"case_id":"T008","source_ids":["R09"],"decision":"NEEDS_REVIEW","calculated_total":null,"findings":[{"agent":"nova","code":"INVALID_DATE","evidence":["R09.delivery_date"]}]},
+    {"case_id":"T009","source_ids":["R10"],"decision":"BLOCK","calculated_total":"2000.00","findings":[{"agent":"ledger","code":"DUPLICATE_SIGNATURE","evidence":["R10.route","R10.delivery_date","R10.manifest_amount","R11.route","R11.delivery_date","R11.manifest_amount"]}]},
+    {"case_id":"T010","source_ids":["R11"],"decision":"BLOCK","calculated_total":"2000.00","findings":[{"agent":"ledger","code":"DUPLICATE_SIGNATURE","evidence":["R10.route","R10.delivery_date","R10.manifest_amount","R11.route","R11.delivery_date","R11.manifest_amount"]}]},
+    {"case_id":"T011","source_ids":["R12"],"decision":"BLOCK","calculated_total":"1300.00","findings":[{"agent":"orbit","code":"POD_MISSING","evidence":["R12.pod_status"]},{"agent":"orbit","code":"SERVICE_DATE_DUE","evidence":["R12.service_due_date","as_of_date"]}]},
+    {"case_id":"T012","source_ids":["R13"],"decision":"BLOCK","calculated_total":"600.00","findings":[{"agent":"orbit","code":"POD_PENDING","evidence":["R13.pod_status"]},{"agent":"orbit","code":"TRIP_LOG_INCOMPLETE","evidence":["R13.trip_log"]}]},
+    {"case_id":"T013","source_ids":["R14"],"decision":"APPROVE","calculated_total":"1875.00","findings":[]},
+    {"case_id":"UNIDENTIFIED:R15","source_ids":["R15"],"decision":"NEEDS_REVIEW","calculated_total":null,"findings":[{"agent":"nova","code":"MISSING_REQUIRED_FIELD","evidence":["R15.trip_id"]}]}
+  ],
+  "invoice_ready_records": ["T001","T002","T013"],
+  "blocked_invoices": ["T003","T004","T005","T006","T009","T010","T011","T012"],
+  "needs_review": ["T007","T008","UNIDENTIFIED:R15"],
+  "approval_queue": ["T001","T002","T013"],
+  "invoice_ready_total": "5575.00",
+  "human_approved": false,
+  "invoices_issued": 0
+}
